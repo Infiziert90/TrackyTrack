@@ -45,11 +45,7 @@ public class Lockboxes
     // Logograms
     // This is used to reject uploads, as 700k data is enough
     [JsonIgnore]
-    public static readonly HashSet<uint> Logograms =
-    [
-        24007, 24008, 24009, 24010, 24011, 24012, 24013, 24014,
-        28009
-    ];
+    public static readonly HashSet<uint> Logograms = [24007, 24008, 24009, 24010, 24011, 24012, 24013, 24014, 24809];
 }
 
 public enum LockboxTypes : uint
