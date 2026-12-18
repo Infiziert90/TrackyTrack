@@ -181,7 +181,7 @@ public class TimerManager
 
         var item = added[0];
         var coffer = removed[0];
-        if (coffer.Quantity * -1 > 1)
+        if (coffer.Quantity < -1)
             return;
 
         // Handle card packs just like any other lockbox
